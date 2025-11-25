@@ -1,0 +1,37 @@
+{
+    "url": "https://example.com",
+    "status": "success",
+    "metrics": {
+      "h1_present": true,
+      "cta_count": 3,
+      "form_count": 1,
+      "avg_form_fields": 4.0,
+      "trust_signals": 2,
+      "mobile_optimized": true,
+      "page_length_words": 1250
+    },
+    "issues": [
+      {
+        "title": "Missing urgency messaging",
+        "severity": "high",
+        "why": "Visitors don't know there's a time-sensitive benefit to converting now",
+        "fix": "Add 'Limited time offer' or 'Join before X date' messaging to hero section",
+        "impact": "5-8%"
+      },
+      {
+        "title": "Form has too many fields without clear benefit",
+        "severity": "high",
+        "why": "Visitors are abandoning at form because they're not sure why they need to provide so much info",
+        "fix": "Add brief field descriptions or use progressive profiling (ask later)",
+        "impact": "3-6%"
+      },
+      {
+        "title": "Only one trust signal visible",
+        "severity": "medium",
+        "why": "Low trust reduces conversion rates, especially for cold traffic",
+        "fix": "Add customer testimonials, security badges, or money-back guarantee prominently",
+        "impact": "2-4%"
+      }
+    ]
+  }
+  
